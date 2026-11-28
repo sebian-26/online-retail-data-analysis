@@ -6,14 +6,14 @@ and presented in **Power BI**.
 
 ## Summary
 
-Years run from December to November, so that each holds a full season.
+Revenue held level only because new products (**+£1,949k**) more than made up
+for a declining range (**−£1,767k**).
 
-Returns were matched in SQL to the purchases they cancel.
+Customers buy by the calendar, in two seasonal waves, with November above all,
+and **264 of them (£1.27M of past revenue)** are candidates for a call or a campaign.
 
-Revenue held level only because new products replaced a declining range.
-
-Customers buy by the calendar, in November above all, and 264 of them are
-candidates for a call or a campaign.
+Returns were matched in SQL to the purchases they cancel, and years run from
+December to November, so that each holds a full season.
 
 ![Power BI overview](figures/powerbi_overview.png)
 
